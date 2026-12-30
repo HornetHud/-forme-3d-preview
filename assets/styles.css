@@ -218,3 +218,60 @@ a:focus-visible, button:focus-visible { outline: 3px solid #9dbd63; outline-offs
 .privacy-warning { border-left: 4px solid #9a5d19; background: #f1e8d8; color: #4a3215; padding: 18px 20px; font-size: 13px; line-height: 1.65; }
 .privacy-warning strong { display: block; margin-bottom: 6px; }
 .privacy-back { margin-top: 35px; }
+
+/* Студия */
+[hidden]{display:none!important}
+.more,.switches,.scene-head,.tints label,.preview-tools{display:flex;align-items:center}
+.more{gap:24px;margin-top:22px;font-weight:600;flex-wrap:wrap}
+.more a:hover{text-decoration:underline}
+.calc-section{background:#192822;padding:64px 0}
+.controls{background:#23362d;border-color:#40564b}
+.switches{padding:4px;background:#15241d;border-radius:12px;margin-bottom:24px;gap:4px}
+.switches button,.scene-head button{cursor:pointer;background:none;color:#dae4d8;border:0;border-radius:9px;padding:12px 6px;font-size:14px;flex:1}
+.switches [aria-pressed=true],.onward,.btn-submit{background:#d7e9c9;color:#14251e}
+.onward{width:100%;margin-top:16px;letter-spacing:0;font-size:15px}
+.onward:hover,.btn-submit:hover{background:#bbd9aa}
+.controls .field input:not([type=checkbox]),.controls .field select,.controls textarea{background:#182820;border-radius:8px;font-size:16px}
+.field>label,.field legend,.triple label{font-size:13px;font-weight:550;letter-spacing:0;text-transform:none}
+.field-note,.check,.form-fine,.consent{font-size:13px}
+.tints{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:22px}
+.tints label{gap:9px;font-size:13px;cursor:pointer;background:#182820;padding:9px;border-radius:9px}
+.tints input{cursor:pointer;background:transparent;border:0;width:38px;height:40px;padding:0;flex:none}
+.tints input::-webkit-color-swatch{border:1px solid #ffffff50;border-radius:6px}
+#tile{display:block;width:100%;accent-color:#c5d8b8;margin:14px 0}
+.calc-grid .preview-panel{background:#f1f2ed;min-height:0;min-width:0}
+.scene-head{padding:17px 20px;justify-content:space-between;gap:10px}
+.scene-head small{display:block;color:#506054;margin-top:4px}
+.scene-head button{background:#244537;color:white;flex:none;padding:12px 16px;font-weight:600}
+#scene{height:clamp(280px,49vh,510px)}
+.preview-tools,.canvas-caption{position:static;background:#e6e7e2;padding:8px 14px}
+.preview-tools{padding-top:14px}
+.canvas-help{background:none;font-size:13px;padding:0}
+.rotation-controls button{border-radius:8px;width:38px;height:38px}
+.canvas-caption{font-size:12px;padding-bottom:13px}
+.estimate-inline{display:block}
+.estimate-inline p{max-width:none;white-space:pre-line;text-align:left;font-size:14px;margin-top:12px}
+#calculator{scroll-margin-top:-60px}
+@media(max-width:940px){.canvas-help{display:none}.preview-tools{justify-content:center}.scene-head{padding:10px;font-size:14px}.tints label{padding:5px}}
+@media(max-width:760px){
+ .calc-section{padding:36px 0}.calc-grid{grid-template-columns:minmax(0,1fr);gap:10px}
+ .calc-grid .preview-panel{position:sticky;top:0;z-index:5}
+ #scene{height:clamp(145px,26svh,260px);width:88%;margin:auto}
+ .preview-tools{padding:5px}.rotation-controls{gap:10px}.rotation-controls button{width:36px;height:34px}
+ .canvas-caption{display:none}.scene-head button{padding:10px 8px;font-size:13px}
+ .controls{padding:14px}.switches{margin-bottom:15px}
+ .controls :is(input,select,button,textarea){scroll-margin-top:calc(26svh + 140px)}
+}
+@media(max-height:550px){.calc-grid .preview-panel{position:relative;top:0}}
+.thumbs,.samples{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin-top:12px}
+.samples{grid-template-columns:repeat(8,minmax(0,1fr));gap:6px}
+.thumbs button,.samples button{background:#1b2921;cursor:pointer;border:2px solid transparent;padding:2px;border-radius:8px;overflow:hidden}
+.thumbs canvas,.samples canvas{display:block;width:100%;height:auto;border-radius:5px}
+.thumbs [aria-pressed=true],.samples [aria-pressed=true]{border-color:#d6edac}
+.thumbs button:hover,.samples button:hover{border-color:white}
+.calc-grid{scroll-margin-top:-70px}
+@media(max-width:400px){.samples{grid-template-columns:repeat(6,minmax(0,1fr))}}
+#saveView{font:650 12px system-ui;width:46px}
+@media(max-width:370px){.rotation-controls{gap:5px}}
+.scene-head>div{min-width:0}
+#modelTitle{overflow-wrap:anywhere}
