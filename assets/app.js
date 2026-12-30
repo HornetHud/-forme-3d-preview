@@ -566,6 +566,12 @@
     drawPreview();
   });
 
+  document.querySelectorAll('[data-kind]').forEach((link) => {
+    link.addEventListener('click', () => {
+      $('kind').value = link.dataset.kind;
+      $('kind').dispatchEvent(new Event('change'));
+    });
+  });
   $('kind').addEventListener('change', () => { syncMode(); calculate(); drawPreview(); });
   $('mode').addEventListener('change', () => { syncMode(); calculate(); drawPreview(); });
   $('complexity').addEventListener('change', calculate);
